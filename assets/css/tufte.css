@@ -136,3 +136,4 @@ ul.pubs .marginnote { text-indent: 0; margin-right: calc(-60% - 1.5rem); }
   }
   ul.pubs li { padding-left: 0; text-indent: 0; }
 }
+article.page > ul.pubs:first-child { margin-top: 0.4rem; }
