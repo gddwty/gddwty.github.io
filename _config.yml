@@ -222,7 +222,7 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
+      layout: tufte-post
       author_profile: false
       read_time: true
       comments: true
@@ -233,7 +233,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: tufte-page
       author_profile: false
 
 

@@ -1,0 +1,138 @@
+/* Gde Dwitya: Tufte type, Paul Graham restraint. */
+
+@font-face {
+  font-family: "et-book";
+  src: url("../fonts/et-book/et-book-roman-line-figures.woff") format("woff");
+  font-weight: normal; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "et-book";
+  src: url("../fonts/et-book/et-book-display-italic-old-style-figures.woff") format("woff");
+  font-weight: normal; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "et-book";
+  src: url("../fonts/et-book/et-book-bold-line-figures.woff") format("woff");
+  font-weight: bold; font-style: normal; font-display: swap;
+}
+
+html { font-size: 15px; }
+body {
+  margin: 0;
+  padding-left: 14rem;
+  width: calc(90% - 14rem);
+  max-width: 1400px;
+  background: #fffff8;
+  color: #111;
+  font-family: et-book, Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  counter-reset: sidenote-counter;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.12em; }
+
+/* ---------- sidebar ---------- */
+nav.side { position: fixed; top: 3.6rem; left: 3rem; width: 8.5rem; }
+nav.side .name { display: block; font-size: 1.35rem; color: #111; text-decoration: none; margin-bottom: 1.6rem; }
+nav.side ul { list-style: none; margin: 0; padding: 0; }
+nav.side li { font-size: 1.2rem; line-height: 1.6; margin: 0 0 0.35rem; }
+nav.side li.gap { margin-top: 1.4rem; }
+nav.side a { color: #777; text-decoration: none; }
+nav.side a:hover { color: #111; text-decoration: underline; }
+nav.side a.on { color: #111; }
+
+/* ---------- headings ---------- */
+h1 { font-weight: 400; font-size: 3.2rem; line-height: 1.1; margin: 3.2rem 0 1rem; width: 55%; }
+h2 { font-style: italic; font-weight: 400; font-size: 2.1rem; line-height: 1; margin: 3.5rem 0 1.2rem; width: 55%; }
+h3 { font-style: italic; font-weight: 400; font-size: 1.7rem; line-height: 1.2; margin: 2.5rem 0 1rem; width: 55%; }
+article.post h2 { font-size: 1.9rem; }
+.dek { font-style: italic; font-size: 1.8rem; line-height: 1.3; margin: 0 0 0.6rem; width: 55%; }
+.meta { font-variant: small-caps; letter-spacing: 0.06em; font-size: 1.15rem; color: #666; margin: 0 0 3rem; }
+
+/* ---------- body text ---------- */
+article { padding: 0 0 2rem; }
+p { width: 55%; font-size: 1.4rem; line-height: 2rem; margin: 1.4rem 0; hyphens: auto; }
+article > ul, article > ol { width: 55%; padding-left: 1.5rem; margin: 1rem 0 1.4rem; }
+article > ul li, article > ol li { font-size: 1.3rem; line-height: 1.8rem; margin: 0 0 0.5rem; }
+blockquote { width: 55%; margin: 1.5rem 0; padding: 0; }
+blockquote p { width: 88%; margin-left: 6%; font-size: 1.3rem; }
+hr { border: 0; width: 55%; margin: 3rem 0; text-align: center; }
+hr::before { content: "· · ·"; color: #999; letter-spacing: 0.4em; }
+
+/* ---------- sidenotes & margin notes ---------- */
+.sidenote, .marginnote {
+  float: right; clear: right; margin-right: -60%; width: 50%;
+  margin-top: 0.3rem; margin-bottom: 0;
+  font-size: 1.1rem; line-height: 1.3; vertical-align: baseline; position: relative;
+}
+.sidenote-number { counter-increment: sidenote-counter; }
+.sidenote-number::after, .sidenote::before { font-family: et-book, Palatino, serif; position: relative; vertical-align: baseline; }
+.sidenote-number::after { content: counter(sidenote-counter); font-size: 1rem; top: -0.5rem; left: 0.1rem; }
+.sidenote::before { content: counter(sidenote-counter) " "; font-size: 1rem; top: -0.5rem; }
+input.margin-toggle { display: none; }
+label.sidenote-number { display: inline-block; max-height: 2rem; }
+.marginnote img { width: 100%; display: block; margin-bottom: 0.4rem; }
+
+/* ---------- figures ---------- */
+figure { margin: 2rem 0; padding: 0; }
+figure.text { width: 55%; }
+figure img { width: 100%; max-width: 560px; display: block; }
+figure .marginnote { margin-top: 0; }
+.photo-grid { width: 55%; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+.photo-grid figure { margin: 0; }
+.photo-grid img { width: 100%; max-width: none; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-grid figcaption { font-size: 1.05rem; margin-top: 0.3rem; color: #444; }
+
+/* ---------- tables ---------- */
+.table-wrap { width: 55%; margin: 2rem 0; }
+table {
+  width: 100%; border-collapse: collapse; font-size: 1.15rem; line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  border-top: 1.5px solid #111; border-bottom: 1.5px solid #111;
+}
+thead th { font-weight: normal; font-style: italic; text-align: left; border-bottom: 1px solid #111; padding: 0.3rem 0.6rem 0.3rem 0; }
+td { padding: 0.15rem 0.6rem 0.15rem 0; vertical-align: top; }
+tbody tr:first-child td { padding-top: 0.5rem; }
+tbody tr:last-child td { padding-bottom: 0.5rem; }
+
+/* ---------- end of post ---------- */
+.endnote { font-size: 1.1rem; color: #666; line-height: 1.5; }
+.back { font-size: 1.2rem; margin: 3rem 0 4rem; }
+
+/* ---------- home: the list of posts ---------- */
+ul.posts { list-style: none; padding: 0; margin: 3.4rem 0 4rem; width: 75%; }
+ul.posts li { font-size: 1.4rem; line-height: 1.5; margin: 0 0 1.1rem; }
+ul.posts a { text-decoration: none; }
+ul.posts a:hover { text-decoration: underline; }
+ul.posts .d { color: #888; font-size: 1.1rem; font-variant-numeric: tabular-nums; margin-left: 0.5rem; white-space: nowrap; }
+
+/* ---------- About / Research / Talks ---------- */
+article.page { padding-top: 3.4rem; }
+article.page > :first-child { margin-top: 0; }
+ul.pubs { list-style: none; padding: 0; margin: 0; width: 55%; }
+ul.pubs li { font-size: 1.3rem; line-height: 1.75rem; margin: 0 0 1.1rem; padding-left: 1.5rem; text-indent: -1.5rem; }
+ul.pubs .links { font-size: 1.1rem; white-space: nowrap; }
+ul.pubs .links a { color: #666; }
+ul.pubs .marginnote { text-indent: 0; margin-right: calc(-60% - 1.5rem); }
+
+/* ---------- small screens ---------- */
+@media (max-width: 760px) {
+  body { padding: 0 6%; width: 88%; }
+  nav.side { position: static; width: auto; margin: 2rem 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.1rem; }
+  nav.side .name { margin: 0 0.6rem 0 0; }
+  nav.side ul { display: flex; flex-wrap: wrap; gap: 0 1rem; }
+  nav.side li, nav.side li.gap { margin: 0; }
+  h1, h2, h3, .dek, p, .table-wrap, hr, figure.text, article > ul, article > ol,
+  blockquote, .photo-grid, ul.posts, ul.pubs { width: 100%; }
+  h1 { font-size: 2.4rem; margin-top: 2rem; }
+  ul.posts { margin-top: 2rem; }
+  article.page { padding-top: 2rem; }
+  .table-wrap { overflow-x: auto; }
+  label.sidenote-number { cursor: pointer; }
+  .sidenote, .marginnote { display: none; }
+  .margin-toggle:checked + .sidenote {
+    display: block; float: left; left: 1rem; clear: both; width: 95%; margin: 1rem 2.5%; position: relative;
+  }
+  figure .marginnote, .table-wrap .marginnote, ul.pubs .marginnote {
+    display: block; float: none; width: 100%; margin: 0.6rem 0; left: 0;
+  }
+  ul.pubs li { padding-left: 0; text-indent: 0; }
+}

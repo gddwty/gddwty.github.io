@@ -1,0 +1,11 @@
+---
+layout: tufte
+---
+{%- assign regular = site.posts | where_exp: "p", "p.list_last != true" -%}
+{%- assign last = site.posts | where_exp: "p", "p.list_last == true" -%}
+{%- assign ordered = regular | concat: last %}
+<ul class="posts">
+{%- for post in ordered %}
+<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% unless post.list_last %}<span class="d">{{ post.date | date: "%b %Y" }}</span>{% endunless %}</li>
+{%- endfor %}
+</ul>

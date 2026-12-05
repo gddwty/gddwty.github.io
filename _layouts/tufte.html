@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.url == "/" -%}{%- assign t = site.title -%}{%- else -%}{%- assign t = page.title | append: " · " | append: site.title -%}{%- endif -%}
+{%- if page.excerpt -%}{%- assign desc = page.excerpt | strip_html | strip_newlines | strip -%}{%- else -%}{%- assign desc = site.description -%}{%- endif %}
+<title>{{ t }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:type" content="{% if page.collection == 'posts' %}article{% else %}website{% endif %}">
+{%- if page.og_image %}
+<meta property="og:image" content="{{ page.og_image | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- else %}
+<meta name="twitter:card" content="summary">
+{%- endif %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+<link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/tufte.css' | relative_url }}">
+</head>
+<body>
+
+{%- assign nav = page.nav | default: "blog" %}
+<nav class="side">
+  <a class="name" href="{{ '/' | relative_url }}">Gde Dwitya</a>
+  <ul>
+    <li><a href="{{ '/' | relative_url }}"{% if nav == "blog" %} class="on"{% endif %}>Blog</a></li>
+    <li><a href="{{ '/about/' | relative_url }}"{% if nav == "about" %} class="on"{% endif %}>About</a></li>
+    <li><a href="{{ '/research/' | relative_url }}"{% if nav == "research" %} class="on"{% endif %}>Research</a></li>
+    <li><a href="{{ '/talks/' | relative_url }}"{% if nav == "talks" %} class="on"{% endif %}>Talks</a></li>
+    <li class="gap"><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+  </ul>
+</nav>
+
+{{ content }}
+
+</body>
+</html>

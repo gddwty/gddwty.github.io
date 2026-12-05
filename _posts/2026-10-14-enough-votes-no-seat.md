@@ -13,12 +13,13 @@ comments: false
 
 <p class="post-tags"><span class="tag">#data</span> <span class="tag">#elections</span> <span class="tag">#Jakarta</span></p>
 
-I have been wondering how hard it really is for a newcomer from a small party to get into the DPR. Not in some remote district where nobody knows the candidates, but in the capital, where a fresh face with a following should have the best shot. So I took the official 2024 results and looked at Jakarta II.
+I have been wondering how hard it really is for a newcomer from a small party to get into the DPR. Not in some remote district where nobody knows the candidates, but in the capital, where a fresh face with a following should have the best shot. So I took the official 2024 results[^kpu] and looked at Jakarta II.
 
 Jakarta II is a slightly odd district. It covers Central and South Jakarta and, for reasons that make sense mainly to election administrators, every Indonesian who votes abroad. It elects seven members, and in 2024 it counted 2.54 million valid votes. The map below shows the capital's three districts. Jakarta II, in gold, is also the most expensive: a party needed 161,019 votes to win its last seat there, against about 130,000 in the other two.
 
 <figure style="max-width: 560px; margin: 1.5em auto;">
   <img src="/images/blog/enough-votes-no-seat/jakarta-districts-2024.jpg" alt="Map of Jakarta's three DPR districts in 2024, with Jakarta II highlighted in gold">
+  <figcaption>Jakarta's three DPR districts, 2024. Jakarta II in gold. Boundaries from OCHA HDX / BPS.</figcaption>
 </figure>
 
 Now the small parties. By "small" I mean the ten parties (marked † in the table) that did not reach 4 percent of the national vote, the threshold for getting any DPR seat at all. Between them they won 413,353 votes in Jakarta II, about one voter in six. The number of seats those votes bought: zero.
@@ -62,4 +63,6 @@ So the answer to the title is: rarely, and mostly for reasons the candidate cann
 
 ---
 
-<small>Data: official results from KPU Decree 360/2024 (20 March 2024 count; Jakarta II includes voters abroad); "small parties" = below the national 4% threshold; boundaries from OCHA HDX / BPS. Claude Code assisted with data visualization.</small>
+<small>"Small parties" = below the national 4% threshold. Claude Code assisted with data visualization.</small>
+
+[^kpu]: Official results from KPU Decree 360/2024, the 20 March 2024 count. Jakarta II includes voters abroad.
