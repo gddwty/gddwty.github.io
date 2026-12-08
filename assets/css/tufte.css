@@ -139,3 +139,8 @@ ul.pubs .marginnote { text-indent: 0; margin-right: calc(-60% - 1.5rem); }
 article.page > ul.pubs:first-child { margin-top: 0.4rem; }
 nav.side .name:hover { text-decoration: underline; }
 img.portrait { display: block; width: 120px; height: auto; margin: 0.4rem 0 0; }
+.talk-grid { margin-top: 0.4rem; }
+.talk-grid img { aspect-ratio: 16 / 9; }
+.talk-grid figcaption { line-height: 1.45rem; margin-top: 0.5rem; }
+.talk-grid figcaption .links a { color: #666; }
+@media (max-width: 760px) { .talk-grid { grid-template-columns: 1fr; } }
