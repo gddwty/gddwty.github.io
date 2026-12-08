@@ -138,3 +138,4 @@ ul.pubs .marginnote { text-indent: 0; margin-right: calc(-60% - 1.5rem); }
 }
 article.page > ul.pubs:first-child { margin-top: 0.4rem; }
 nav.side .name:hover { text-decoration: underline; }
+img.portrait { display: block; width: 180px; height: auto; margin: 0.4rem 0 0; }
