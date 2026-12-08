@@ -1,5 +1,5 @@
 ---
-permalink: /
+permalink: /notes/
 title: "Notes"
 layout: tufte-home
 nav: blog

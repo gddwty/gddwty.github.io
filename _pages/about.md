@@ -1,9 +1,10 @@
 ---
-permalink: /about/
+permalink: /
 title: "About"
 nav: about
 redirect_from:
   - /about.html
+  - /about/
 ---
 
 <img class="portrait" src="/images/profile.jpg" alt="Gde Dwitya">
