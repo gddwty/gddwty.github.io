@@ -2,6 +2,8 @@
 permalink: /research/
 title: "Research"
 nav: research
+redirect_from:
+  - /blog/oral-history-of-yudhoyonos-career/
 ---
 
 <h2>Articles</h2>
@@ -23,7 +25,7 @@ nav: research
 <h2>Book Reviews</h2>
 
 <ul class="pubs">
-<li>Review of <i>Standing Firm for Indonesia's Democracy: An Oral History of President Susilo Bambang Yudhoyono</i>, eds. Takashi Shiraishi, Jun Honna, Wahyu Prasetyawan, and Nobuhiro Aizawa. <i>The Indonesian Quarterly</i> 52 (2), 2024: 167–170. <span class="links"><a href="/blog/oral-history-of-yudhoyonos-career/">[read]</a></span></li>
+<li>Review of <i>Standing Firm for Indonesia's Democracy: An Oral History of President Susilo Bambang Yudhoyono</i>, eds. Takashi Shiraishi, Jun Honna, Wahyu Prasetyawan, and Nobuhiro Aizawa. <i>The Indonesian Quarterly</i> 52 (2), 2024: 167–170. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/reviews/IQ%20Q2%20Book%20Review%20-%20Pak%20Gde.pdf" target="_blank" rel="noopener">[pdf]</a></span></li>
 <li>Review of <i>Electoral Dynamics in Indonesia: Money Politics, Patronage, and Clientelism at the Grassroots</i>, eds. Edward Aspinall and Mada Sukmajati. <i>Southeast Asian Studies</i>, 2018. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/reviews/seas0701_br_metera.pdf" target="_blank" rel="noopener">[pdf]</a></span></li>
 <li>Review of <i>Asia Africa Development Divergence: A Question of Intent</i> by David Henley. <i>Jurnal Lembaran Sejarah</i>, 2018. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/reviews/metera_-_review_henley.pdf" target="_blank" rel="noopener">[pdf]</a></span></li>
 <li>“Taking Religion More Seriously: Beyond Secular Assumptions in Studying Religion and Politics in Indonesia.” <i>Jurnal Penelitian Politik</i> (LIPI), 2017. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/reviews/2017_metera_review_hadiz___buehler.pdf" target="_blank" rel="noopener">[pdf]</a></span></li>
