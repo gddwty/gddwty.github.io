@@ -6,6 +6,6 @@ layout: tufte
 {%- assign ordered = regular | concat: last %}
 <ul class="posts">
 {%- for post in ordered %}
-<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% unless post.list_last %}<span class="d">{{ post.date | date: "%b %Y" }}</span>{% endunless %}</li>
+<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% unless post.list_last %}<span class="d">{% if post.date_precision == "year" %}{{ post.date | date: "%Y" }}{% else %}{{ post.date | date: "%b %Y" }}{% endif %}</span>{% endunless %}</li>
 {%- endfor %}
 </ul>

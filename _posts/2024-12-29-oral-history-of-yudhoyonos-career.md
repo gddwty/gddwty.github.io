@@ -2,6 +2,7 @@
 title: "Oral History of Yudhoyono's Career"
 permalink: /blog/oral-history-of-yudhoyonos-career/
 topics: [presidents, bookreview]
+published_in: 'First published in *The Indonesian Quarterly* 52, no. 2 (2024): 167–170.'
 excerpt: "A review of Standing Firm for Indonesia's Democracy, an oral history of Susilo Bambang Yudhoyono's career, from military officer to two-term president."
 read_time: true
 share: false
@@ -34,5 +35,3 @@ There are at least two reasons why the raw materials in this book are invaluable
 Second, producing such a scholarly work requires enormous effort, particularly in gaining access to presidents or ex-presidents, which is notoriously difficult. Researchers must be highly trusted to secure the time and cooperation of such high-profile individuals. The editors of this book, being prominent Indonesianists with significant connections in presidential circles, managed to achieve this. Without their expertise and connections, producing a book of this nature would be nearly impossible.
 
 Thus, the editors have rendered a great service to the community of scholars studying Indonesia. This book will be especially important for those focusing on presidential studies in the country. Admittedly, the study of presidents and presidentialism in Indonesia has not yet attained the popularity it enjoys in other established democracies, such as the United States. However, this book could serve as a crucial starting point for many significant future studies.
-
-<small>Originally published in *The Indonesian Quarterly* 52, no. 2 (2024): 167–170.</small>

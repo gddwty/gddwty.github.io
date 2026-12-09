@@ -1,14 +1,15 @@
 ---
 layout: tufte
 ---
-<article class="post">
-<h1>{{ page.title }}</h1>
+<article class="post"{% if page.lang %} lang="{{ page.lang }}"{% endif %}>
+{%- capture pubnote %}{% if page.published_in %}<label for="sn-published" class="margin-toggle pubnote-mark"></label><input type="checkbox" id="sn-published" class="margin-toggle"><span class="marginnote pubnote" lang="{{ page.lang | default: 'en' }}">{{ page.published_in | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% endif %}{% endcapture %}
+<h1>{{ page.title }}{% unless page.dek %}{{ pubnote }}{% endunless %}</h1>
 {%- if page.dek %}
-<p class="dek">{{ page.dek }}</p>
+<p class="dek">{{ page.dek }}{{ pubnote }}</p>
 {%- endif %}
-<p class="meta">{{ page.date | date: "%-d %B %Y" }}{% if page.stream %} · {{ page.stream }}{% endif %}</p>
+<p class="meta">{% case page.date_precision %}{% when "year" %}{{ page.date | date: "%Y" }}{% when "month" %}{{ page.date | date: "%B %Y" }}{% else %}{{ page.date | date: "%-d %B %Y" }}{% endcase %}{% if page.stream %} · {{ page.stream }}{% endif %}</p>
 
 {{ content }}
 
-<p class="back"><a href="{{ '/notes/' | relative_url }}">← Notes</a></p>
+<p class="back"><a href="{{ '/writings/' | relative_url }}">← Writings</a></p>
 </article>
