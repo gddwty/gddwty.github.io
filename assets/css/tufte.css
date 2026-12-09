@@ -76,6 +76,8 @@ label.sidenote-number { display: inline-block; max-height: 2rem; }
 .pubnote::before { content: "* "; }
 h1 .pubnote { margin-top: 0.6rem; }
 .marginnote img { width: 100%; display: block; margin-bottom: 0.4rem; }
+.about-photo { margin-top: 0.4rem; width: 40%; margin-right: -50%; }
+.about-photo img { margin: 0; }
 
 /* ---------- figures ---------- */
 figure { margin: 2rem 0; padding: 0; }
@@ -145,6 +147,7 @@ ul.pubs .marginnote { text-indent: 0; margin-right: calc(-60% - 1.5rem); }
     display: block; float: none; width: 100%; margin: 0.6rem 0; left: 0;
   }
   ul.pubs li { padding-left: 0; text-indent: 0; }
+  .marginnote.about-photo { display: block; float: none; width: 70%; max-width: 320px; margin: 0 0 1.5rem; }
 }
 article.page > ul.pubs:first-child { margin-top: 0.4rem; }
 nav.side .name:hover { text-decoration: underline; }

@@ -7,7 +7,7 @@ redirect_from:
   - /about/
 ---
 
-I study Indonesian politics and write reports for clients. Much of what I know comes from conversations with my network of sources and from looking at statistical data.
+<span class="marginnote about-photo"><img src="/images/gde-chicago.jpg" alt="Gde Dwitya on State Street in Chicago, in front of the Chicago Theatre marquee"></span>I study Indonesian politics and write reports for clients. Much of what I know comes from conversations with my network of sources and from looking at statistical data.
 
 My other hat is academic. I teach at a graduate school in Jakarta and occasionally conduct academic research. I received my PhD in Political Science from Northwestern University.
 
