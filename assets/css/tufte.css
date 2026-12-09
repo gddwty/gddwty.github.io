@@ -50,6 +50,7 @@ article.post h2 { font-size: 1.9rem; }
 /* ---------- body text ---------- */
 article { padding: 0 0 2rem; }
 p { width: 55%; font-size: 1.4rem; line-height: 2rem; margin: 1.4rem 0; hyphens: auto; }
+article.page p { hyphens: manual; }
 article > ul, article > ol { width: 55%; padding-left: 1.5rem; margin: 1rem 0 1.4rem; }
 article > ul li, article > ol li { font-size: 1.3rem; line-height: 1.8rem; margin: 0 0 0.5rem; }
 blockquote { width: 55%; margin: 1.5rem 0; padding: 0; }
