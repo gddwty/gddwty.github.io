@@ -25,4 +25,5 @@ redirect_from:
   - /blog/elder-brother-of-the-king/
   - /blog/wijk-kampoeng-bandjar/
   - /blog/singaraja-1939-map-key/
+  - /blog/frampton-dan-les-paul-hitam/
 ---
