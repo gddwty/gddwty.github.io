@@ -11,6 +11,13 @@ nav: research
 <li>“How Illiberal is Indonesia's Democracy? A Comparative Perspective on Indonesia's State Enforcement of Religion.” <i>Muslim Politics Review</i>, 2022. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/rei/main/paper/Metera%20-%20Muslim%20Politics%20Review.pdf" target="_blank" rel="noopener">[paper]</a> <a href="https://github.com/gddwty/rei" target="_blank" rel="noopener">[replication]</a></span></li>
 <li>“Local Politics and the Formation of Subnational Imagined Communities: The Cases of Tabanan Lovers and Buleleng Jengah.” <i>Kawalu: Journal of Local Culture</i>, 2015. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/articles/subnational%20imagined%20communities.pdf" target="_blank" rel="noopener">[paper]</a></span></li>
 <li>“Democratic Transition and the Changing Pattern of State-Religion Relations in Indonesia: A Study of Institutional Change at Subnational Level.” <i>EDGS Working Paper</i> No. 6, 2013. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/articles/edgs%20working%20paper.pdf" target="_blank" rel="noopener">[paper]</a></span></li>
+<li>“Workplace and Home: Understanding the Sai Baba Movement in Bali as an Urban Phenomenon.” <i>Jurnal Kajian Bali</i> 1 (2), 2011: 76–98. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/articles/workplace_and_home.pdf" target="_blank" rel="noopener">[paper]</a></span></li>
+</ul>
+
+<h2>Book Chapters</h2>
+
+<ul class="pubs">
+<li>“Vision Comes True: Rabindranath Tagore and Balinese Contemporary Religious Identity.” In <i>Tagore the Eternal Seeker: Footprints of a World Traveller</i>, eds. Suryakanthi Tripathi and Radha Chakravarty. New Delhi: Vij Books and Indian Council of World Affairs, 2015: 308–319. <span class="links"><a href="https://raw.githubusercontent.com/gddwty/papers/main/chapters/2015_metera_tagore.pdf" target="_blank" rel="noopener">[pdf]</a></span></li>
 </ul>
 
 <h2>Book Reviews</h2>
