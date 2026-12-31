@@ -1,39 +1,22 @@
 ---
-title: "Reading Jokowi through a Biography"
+title: "Memahami Jokowi Lewat Biografi"
+lang: id
 date: 2020-10-04 12:00:00 +0000
 permalink: /blog/reading-jokowi-through-a-biography/
 topics: [presidents, bookreview]
-published_in: 'First published in *Jawa Pos*, October 4, 2020, as “[Memahami Jokowi Lewat Biografi](https://www.jawapos.com/minggu/buku/04/10/2020/memahami-jokowi-lewat-biografi/){:target="_blank" rel="noopener"}.”'
-excerpt: "–contradictions need explaining, not just listing. A note on my 2020 Jawa Pos review of Ben Bland's Man of Contradictions."
+published_in: 'Terbit pertama di *Jawa Pos*, 4 Oktober 2020. [Versi asli](https://www.jawapos.com/minggu/buku/04/10/2020/memahami-jokowi-lewat-biografi/){:target="_blank" rel="noopener"}.'
+excerpt: "–kontradiksi perlu dijelaskan, tidak cukup didaftar. Terbit pertama di Jawa Pos, 4 Oktober 2020."
 read_time: true
 share: false
 related: false
 comments: false
 ---
 
-*–contradictions need explaining, not just listing*
+*–kontradiksi perlu dijelaskan, tidak cukup didaftar*
 
-In 2020 I reviewed Ben Bland's *Man of Contradictions: Joko Widodo and the Struggle to Remake Indonesia* for [*Jawa Pos*](https://www.jawapos.com/minggu/buku/04/10/2020/memahami-jokowi-lewat-biografi/){:target="_blank" rel="noopener"}. Bland, then at the Lowy Institute, has a thesis that is interesting if not surprising: Jokowi is full of contradictions.
-
-The list is real. The man who won Solo by listening, relocating street vendors through patient *blusukan* until they felt *diuwongke*, treated as people, became a president of odd pairings. He issued sixteen deregulation packages to court foreign investors, then took Grasberg back from Freeport. He came in as a reformer and brought retired generals into the cabinet. The KPK was cut down on his watch. In 2020 his son Gibran and son-in-law Bobby were running for mayor in Solo and Medan.
-
-What I liked was the method. Bland reads the president through his biography, through what Solo made of him, a tradition that runs back to O.G. Roeder's *Anak Desa* on Soeharto. Vedi Hadiz had suggested as much in 2014: watch how Jokowi ran Solo to see how he would run the country.
-
-What I missed was an explanation. As Marcus Mietzner had already put it, "full of contradictions" is analytically blunt. Which politician isn't? The real question is why these contradictions and not others, and what in the Solo years accounts for them. Bland declines to answer; explaining, he worries, would oversimplify.
-
-An answer is available. Read Jokowi with Jeffrey Winters' eye for power resources and the contradictions start to look like arithmetic. Jokowi was the only president without control of a party. He was no oligarch, no general, no bureaucrat. His one asset in national politics was a limited army of volunteers. A president that poor in power will compromise often. Bringing in retired generals was not a betrayal of his reformist image so much as a patch on his power deficit.
-
-The thesis informs. It would have been better if it explained.
-
-*Added December 2026.* Gibran won in Solo, and four years later became vice president. The power deficit, it seems, was being patched for the long term.
-
----
-
-The original, in Indonesian, as it appeared in *Jawa Pos*:
+<p class="note-pointer" lang="en">In Indonesian. <a href="#note">A note in English</a> follows the article.</p>
 
 <div class="reprint" lang="id" markdown="1">
-
-**Memahami Jokowi Lewat Biografi**
 
 Joko Widodo alias Jokowi adalah fenomena dalam kancah politik Indonesia. Ia adalah presiden pertama dalam sejarah negeri ini yang tidak berasal dari kalangan ningrat politik. Karena latar belakang itu, Jokowi kemudian dibebani sejumlah harapan oleh para pengamat maupun relawan pendukung.
 
@@ -70,6 +53,30 @@ Dengan keterbatasan sumber kekuatan yang ia miliki, masuk akal jika pemerintahan
 Tesis buku ini bahwa Jokowi sarat kontradiksi memang informatif dan menarik. Namun, akan lebih istimewa jika buku ini mampu menjelaskannya. (*)
 
 <small>Buku: *Man of Contradictions: Joko Widodo and the Struggle to Remake Indonesia* · Pengarang: Ben Bland · Penerbit: Penguin Random House Australia · Cetakan: 2020 · ISBN: 9781760145217 · Jumlah: 120 pages</small>
+
+</div>
+
+---
+
+<div class="english-note" lang="en" markdown="1">
+
+## Reading Jokowi through a Biography {#note}
+
+*–contradictions need explaining, not just listing*
+
+In 2020 I reviewed Ben Bland's *Man of Contradictions: Joko Widodo and the Struggle to Remake Indonesia* for [*Jawa Pos*](https://www.jawapos.com/minggu/buku/04/10/2020/memahami-jokowi-lewat-biografi/){:target="_blank" rel="noopener"}. Bland, then at the Lowy Institute, has a thesis that is interesting if not surprising: Jokowi is full of contradictions.
+
+The list is real. The man who won Solo by listening, relocating street vendors through patient *blusukan* until they felt *diuwongke*, treated as people, became a president of odd pairings. He issued sixteen deregulation packages to court foreign investors, then took Grasberg back from Freeport. He came in as a reformer and brought retired generals into the cabinet. The KPK was cut down on his watch. In 2020 his son Gibran and son-in-law Bobby were running for mayor in Solo and Medan.
+
+What I liked was the method. Bland reads the president through his biography, through what Solo made of him, a tradition that runs back to O.G. Roeder's *Anak Desa* on Soeharto. Vedi Hadiz had suggested as much in 2014: watch how Jokowi ran Solo to see how he would run the country.
+
+What I missed was an explanation. As Marcus Mietzner had already put it, "full of contradictions" is analytically blunt. Which politician isn't? The real question is why these contradictions and not others, and what in the Solo years accounts for them. Bland declines to answer; explaining, he worries, would oversimplify.
+
+An answer is available. Read Jokowi with Jeffrey Winters' eye for power resources and the contradictions start to look like arithmetic. Jokowi was the only president without control of a party. He was no oligarch, no general, no bureaucrat. His one asset in national politics was a limited army of volunteers. A president that poor in power will compromise often. Bringing in retired generals was not a betrayal of his reformist image so much as a patch on his power deficit.
+
+The thesis informs. It would have been better if it explained.
+
+*Added December 2026.* Gibran won in Solo, and four years later became vice president. The power deficit, it seems, was being patched for the long term.
 
 </div>
 

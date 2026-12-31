@@ -13,20 +13,6 @@ comments: false
 
 *–a sacrifice now for votes later*
 
-In September 2023 the Indonesian Solidarity Party (PSI) made Kaesang Pangarep, the president's youngest son, its chairman. He had joined the party only days earlier and had no political record. The party also announced *Jokowisme*, the idea that Jokowi's way of governing amounts to a philosophy, and promised to follow the president's lead on whom to back for president.
-
-For a party built on a progressive, liberal-democratic brand, this looked like self-harm. The executive was under fire for democratic backsliding. Jokowi was signalling support for Prabowo Subianto, a candidate with a record of human rights allegations. Members were resigning in protest. I tried to make sense of it in [*The Jakarta Post*](https://www.thejakartapost.com/opinion/2023/10/14/psis-electoral-gambit-will-it-pay-dividends){:target="_blank" rel="noopener"}.
-
-My reading was that the confusion was calculated: a gambit, giving something up front in the hope of a larger gain later. The problem it was meant to solve was arithmetic. A party needs 4 percent of the national vote to take any seats in the DPR. In 2019 PSI won 1.89 percent, about 2.6 million votes. It had two handicaps: no charismatic figure to draw voters directly, and a liberal-democratic programme that speaks to a very small constituency. It could not change the second, so it fixed the first. Jokowi's approval stood above 75 percent, and the hope was a coattail.
-
-I thought the move made sense in the short run. European social democrats grew once they left their revolutionary corner. But I also warned that popularity has an expiry date. Yudhoyono's Demokrat had once stood at the top, then slid. A party that ties itself to one man's reputation shares its fate.
-
-*Added December 2026.* The bet half paid. In February 2024 PSI won 4.26 million votes, 2.81 percent: well up on 2019, and still short of the threshold. Kaesang's party got bigger, but not big enough to sit in Senayan.
-
----
-
-The full text:
-
 <div class="reprint" markdown="1">
 
 **PSI’s Electoral Gambit: Will It Pay Dividends?**
@@ -72,6 +58,20 @@ Personal popularity, much like any other political commodity, comes with an expi
 PSI ought to be mindful, recognizing that their short-term tactical maneuver may run counter to their long-term strategic objective: namely to establish a stable presence in Indonesia's political arena.
 
 </div>
+
+---
+
+## A note on this piece {#note}
+
+In September 2023 the Indonesian Solidarity Party (PSI) made Kaesang Pangarep, the president's youngest son, its chairman. He had joined the party only days earlier and had no political record. The party also announced *Jokowisme*, the idea that Jokowi's way of governing amounts to a philosophy, and promised to follow the president's lead on whom to back for president.
+
+For a party built on a progressive, liberal-democratic brand, this looked like self-harm. The executive was under fire for democratic backsliding. Jokowi was signalling support for Prabowo Subianto, a candidate with a record of human rights allegations. Members were resigning in protest. I tried to make sense of it in [*The Jakarta Post*](https://www.thejakartapost.com/opinion/2023/10/14/psis-electoral-gambit-will-it-pay-dividends){:target="_blank" rel="noopener"}.
+
+My reading was that the confusion was calculated: a gambit, giving something up front in the hope of a larger gain later. The problem it was meant to solve was arithmetic. A party needs 4 percent of the national vote to take any seats in the DPR. In 2019 PSI won 1.89 percent, about 2.6 million votes. It had two handicaps: no charismatic figure to draw voters directly, and a liberal-democratic programme that speaks to a very small constituency. It could not change the second, so it fixed the first. Jokowi's approval stood above 75 percent, and the hope was a coattail.
+
+I thought the move made sense in the short run. European social democrats grew once they left their revolutionary corner. But I also warned that popularity has an expiry date. Yudhoyono's Demokrat had once stood at the top, then slid. A party that ties itself to one man's reputation shares its fate.
+
+*Added December 2026.* The bet half paid. In February 2024 PSI won 4.26 million votes, 2.81 percent: well up on 2019, and still short of the threshold. Kaesang's party got bigger, but not big enough to sit in Senayan.
 
 ---
 

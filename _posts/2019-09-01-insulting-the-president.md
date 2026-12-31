@@ -1,36 +1,23 @@
 ---
-title: "Do We Need a Law against Insulting the President?"
+title: "Perlukah Pasal Penghinaan Presiden?"
+lang: id
 date: 2019-09-01 12:00:00 +0000
 date_precision: month
 permalink: /blog/insulting-the-president/
 topics: [presidents, democracy, essay]
-published_in: 'First published in *Geotimes*, September 2019, as “[Perlukah Pasal Penghinaan Presiden?](https://geotimes.id/komentar/perlukah-pasal-penghinaan-presiden/){:target="_blank" rel="noopener"}”'
-excerpt: "–no, and the president has better things to do. A note on my 2019 Geotimes piece on the Tempo cover, the draft criminal code, and what a head of state's image actually rests on."
+published_in: 'Terbit pertama di *Geotimes*, September 2019. [Versi asli](https://geotimes.id/komentar/perlukah-pasal-penghinaan-presiden/){:target="_blank" rel="noopener"}.'
+excerpt: "–tidak, dan presiden punya urusan yang lebih penting. Terbit pertama di Geotimes, September 2019."
 read_time: true
 share: false
 related: false
 comments: false
 ---
 
-*–no, and the president has better things to do*
+*–tidak, dan presiden punya urusan yang lebih penting*
 
-In September 2019 *Tempo* put Joko Widodo on its cover with a long-nosed shadow, Pinocchio-style. A group of his supporters, Jokowi Mania, took the magazine to the Press Council and demanded a withdrawal and an apology. At the same moment the House was about to pass a new criminal code with an article that punished insulting the president or vice president with up to three and a half years in prison.
-
-I asked in [*Geotimes*](https://geotimes.id/komentar/perlukah-pasal-penghinaan-presiden/){:target="_blank" rel="noopener"} whether the article was needed. My answer was no, and the reason was the president's own week. He had just been re-elected and the desk was full: the crisis in Papua, a crisis of trust over what looked like a systematic weakening of the KPK, and forest fires in Pelalawan, Riau, which he had flown out to see. His campaign slogan described the job well enough: *kerja, kerja, kerja*. Image came somewhere down the list.
-
-Besides, the legal ground was weak. The Constitutional Court had struck down a similar article in 2006, and most of the public was against it. Dragging the president into another fight over the code would only add to his load.
-
-The deeper point is about how leaders are judged in a democracy. Voters look back at what got done, the economy above all; political scientists call it retrospective voting. Jokowi was not running again, but his legacy would work the same way. It would rest on Papua, the KPK and the fires, not on a magazine cover. If the president did not feel the need to sue *Tempo*, his supporters could take the hint.
-
-*Added December 2026.* The code was postponed in September 2019, amid mass protests, then passed in December 2022 with the article intact, as Article 218. My argument lost.
-
----
-
-The original, in Indonesian, as it appeared in *Geotimes*:
+<p class="note-pointer" lang="en">In Indonesian. <a href="#note">A note in English</a> follows the article.</p>
 
 <div class="reprint" lang="id" markdown="1">
-
-**Perlukah Pasal Penghinaan Presiden?**
 
 Sampul majalah *Tempo* tanggal 16-22 September menuai kontroversi. Gambar yang memuat bayangan presiden Joko Widodo dengan hidung panjang itu menurut sebagian pendukung Jokowi telah menghina kepala negara. Dus, sekelompok pendukung Jokowi yang tergabung dalam Jokowi Mania [mengadukan Tempo](https://tirto.id/jokowi-mania-adukan-majalah-tempo-ke-dewan-pers-eibr){:target="_blank" rel="noopener"} ke Dewan Pers pada hari Senin lalu. Mereka menuntut Tempo menarik majalah dari peredaran, memberikan klarifikasi, dan meminta maaf. Menurut ketua umum Jokowi Mania, Tempo telah menciptakan narasi seakan-akan Jokowi tidak berpihak pada pemberantasan korupsi. Menurut kuasa hukum Jokowi Mania, sampul Tempo dinilai tidak etis dan tidak mendidik (Tirto 16/11/2019).
 
@@ -63,6 +50,26 @@ Dalam demokrasi, citra kepala negara sangat bergantung pada bagaimana pekerjaan 
 Citra kepala negara, sebaliknya, saya yakin tidak akan dipengaruhi oleh bagaimana sebuah majalah membuat sampul tentang beliau. Jika presiden Jokowi tidak merasa perlu untuk memperkarakan sampul majalah Tempo, maka saya rasa pendukungnya juga harus menghargai tanda-tanda tersebut.
 
 Kepala negara sedang bekerja keras, mari kita dukung beliau dengan tidak membuat polemik tambahan.
+
+</div>
+
+---
+
+<div class="english-note" lang="en" markdown="1">
+
+## Do We Need a Law against Insulting the President? {#note}
+
+*–no, and the president has better things to do*
+
+In September 2019 *Tempo* put Joko Widodo on its cover with a long-nosed shadow, Pinocchio-style. A group of his supporters, Jokowi Mania, took the magazine to the Press Council and demanded a withdrawal and an apology. At the same moment the House was about to pass a new criminal code with an article that punished insulting the president or vice president with up to three and a half years in prison.
+
+I asked in [*Geotimes*](https://geotimes.id/komentar/perlukah-pasal-penghinaan-presiden/){:target="_blank" rel="noopener"} whether the article was needed. My answer was no, and the reason was the president's own week. He had just been re-elected and the desk was full: the crisis in Papua, a crisis of trust over what looked like a systematic weakening of the KPK, and forest fires in Pelalawan, Riau, which he had flown out to see. His campaign slogan described the job well enough: *kerja, kerja, kerja*. Image came somewhere down the list.
+
+Besides, the legal ground was weak. The Constitutional Court had struck down a similar article in 2006, and most of the public was against it. Dragging the president into another fight over the code would only add to his load.
+
+The deeper point is about how leaders are judged in a democracy. Voters look back at what got done, the economy above all; political scientists call it retrospective voting. Jokowi was not running again, but his legacy would work the same way. It would rest on Papua, the KPK and the fires, not on a magazine cover. If the president did not feel the need to sue *Tempo*, his supporters could take the hint.
+
+*Added December 2026.* The code was postponed in September 2019, amid mass protests, then passed in December 2022 with the article intact, as Article 218. My argument lost.
 
 </div>
 

@@ -1,0 +1,1 @@
+{% case include.precision %}{% when "year" %}{{ include.date | date: "%Y" }}{% when "month" %}{{ include.date | date: "%B %Y" }}{% else %}{{ include.date | date: "%-d %B %Y" }}{% endcase %}

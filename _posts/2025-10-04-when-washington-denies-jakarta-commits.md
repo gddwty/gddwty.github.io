@@ -13,20 +13,6 @@ comments: false
 
 *–two populists, two climates*
 
-The UN General Assembly in September 2025 offered an unusual pairing. Donald Trump told the hall that the climate crisis was a fantasy. Shortly after, Prabowo Subianto pledged that Indonesia would reach net-zero emissions by 2060, or earlier. I wrote about the contrast in [*The Jakarta Post*](https://www.thejakartapost.com/opinion/2025/10/04/when-washington-denies-jakarta-commits){:target="_blank" rel="noopener"}.
-
-What struck me was not only the gap between the two men but who stood on which side of it. Both are populists. Populists from the Global South usually put growth first and treat climate mitigation as a rich country's luxury. Here it was the other way round.
-
-My explanation was about audiences. Jakarta was speaking to the world. A rising middle power wants standing, and climate is one way to earn it. It also had something to make up for: the target of 23 percent renewable energy by 2025 was missed and quietly revised. And it needs money. The energy ministry put the bill for net zero by 2060 at around USD 1 trillion. A firm pledge abroad is how you keep investors and partners at the table.
-
-Washington was speaking to itself. Trump's "America First" is tied to reviving domestic energy production, and climate has become a partisan fault line: in a 2022 Pew poll, 78 percent of Democrats saw climate change as a threat to the country, against 23 percent of Republicans. The speech was given at the UN, but it was meant for his base.
-
-The broader point is that reasoned leadership need not come from the old metropoles of the North.
-
----
-
-The full text:
-
 <div class="reprint" markdown="1">
 
 **When Washington Denies, Jakarta Commits**
@@ -56,3 +42,17 @@ While Washington remains preoccupied with its domestic battles, Jakarta has offe
 In an era when geopolitical power centers are shifting, it is becoming clear that reasoned leadership need not come only from the traditional metropoles of the Global North. Emerging powers of the Global South, Indonesia among them, are increasingly capable of articulating visions that resonate with global norms and expectations.
 
 </div>
+
+---
+
+## A note on this piece {#note}
+
+The UN General Assembly in September 2025 offered an unusual pairing. Donald Trump told the hall that the climate crisis was a fantasy. Shortly after, Prabowo Subianto pledged that Indonesia would reach net-zero emissions by 2060, or earlier. I wrote about the contrast in [*The Jakarta Post*](https://www.thejakartapost.com/opinion/2025/10/04/when-washington-denies-jakarta-commits){:target="_blank" rel="noopener"}.
+
+What struck me was not only the gap between the two men but who stood on which side of it. Both are populists. Populists from the Global South usually put growth first and treat climate mitigation as a rich country's luxury. Here it was the other way round.
+
+My explanation was about audiences. Jakarta was speaking to the world. A rising middle power wants standing, and climate is one way to earn it. It also had something to make up for: the target of 23 percent renewable energy by 2025 was missed and quietly revised. And it needs money. The energy ministry put the bill for net zero by 2060 at around USD 1 trillion. A firm pledge abroad is how you keep investors and partners at the table.
+
+Washington was speaking to itself. Trump's "America First" is tied to reviving domestic energy production, and climate has become a partisan fault line: in a 2022 Pew poll, 78 percent of Democrats saw climate change as a threat to the country, against 23 percent of Republicans. The speech was given at the UN, but it was meant for his base.
+
+The broader point is that reasoned leadership need not come from the old metropoles of the North.

@@ -1,37 +1,22 @@
 ---
-title: "Two Scenarios for a Government without Opposition"
+title: "Dua Skenario Bila Gerindra dan Demokrat Beneran Gabung Koalisi Pemerintah"
+lang: id
 date: 2019-10-14 12:00:00 +0000
 permalink: /blog/government-without-opposition/
 topics: [democracy, essay]
-published_in: 'First published in *Mojok*, October 14, 2019, as “[Dua Skenario Bila Gerindra dan Demokrat Beneran Gabung Koalisi Pemerintah](https://mojok.co/esai/dua-skenario-bila-gerindra-dan-demokrat-beneran-gabung-koalisi-pemerintah/){:target="_blank" rel="noopener"}.”'
-excerpt: "–cartel or consociation, probably both. A note on my 2019 Mojok piece, written as Gerindra and Demokrat edged toward Jokowi's second cabinet."
+published_in: 'Terbit pertama di *Mojok*, 14 Oktober 2019. [Versi asli](https://mojok.co/esai/dua-skenario-bila-gerindra-dan-demokrat-beneran-gabung-koalisi-pemerintah/){:target="_blank" rel="noopener"}.'
+excerpt: "–kartel atau konsosiasi, barangkali keduanya. Terbit pertama di Mojok, 14 Oktober 2019."
 read_time: true
 share: false
 related: false
 comments: false
 ---
 
-*–cartel or consociation, probably both*
+*–kartel atau konsosiasi, barangkali keduanya*
 
-In October 2019, ten days before Jokowi's second cabinet was named, Prabowo met the president on a Friday. Yudhoyono had met him the day before. Both meetings were about joining the government. I wrote [a piece for Mojok](https://mojok.co/esai/dua-skenario-bila-gerindra-dan-demokrat-beneran-gabung-koalisi-pemerintah/){:target="_blank" rel="noopener"} asking what happens to a democracy when the losers move in with the winners.
-
-Opposition would not vanish. PAN and PKS looked set to stay out. But it would be much weaker, and a weak opposition means a weak check on the executive. A parliament without real opponents drifts toward the rubber stamp. The New Order's MPR is the extreme case.
-
-Beyond that, I saw two scenarios. The first is a cartel. Dan Slater and Erica Simmons call the Indonesian version "promiscuous power-sharing": the president hands out cabinet seats to nearly everyone, including parties that lost. The cost is vertical accountability. Elections are supposed to let voters punish parties. If the losers govern anyway, your vote matters less, and democracy turns collusive.
-
-The second is consociation, Arend Lijphart's more hopeful reading of the same behaviour. In deeply divided societies, rival elites can sit at one table on purpose, set aside differences of ideology, ethnicity or religion, and make the system more stable.
-
-My answer was that both could happen at once. A big tent might lower the polarization of 2019, at least until the next election. But elites who all sit on the same side stop arguing in earnest, and decisions that deserved a fight would pass without one.
-
-*Added December 2026.* Gerindra joined that month: Prabowo became defense minister. Demokrat followed in February 2024, when Agus Harimurti Yudhoyono entered the cabinet, leaving PKS as the only party outside. The cartel scenario, it is fair to say, did not stay a scenario.
-
----
-
-The original, in Indonesian, as it appeared in *Mojok*:
+<p class="note-pointer" lang="en">In Indonesian. <a href="#note">A note in English</a> follows the article.</p>
 
 <div class="reprint" lang="id" markdown="1">
-
-**Dua Skenario Bila Gerindra dan Demokrat Beneran Gabung Koalisi Pemerintah**
 
 Pertemuan Presiden Joko Widodo dengan Ketua Umum Partai Gerindra Prabowo Subianto pada Jumat (11/10) makin memantapkan keyakinan bahwa Gerindra akan masuk koalisi pemerintah. Sebagaimana diakui [Jokowi sendiri](https://www.liputan6.com/news/read/4084350/melihat-kemesraan-jokowi-prabowo-dan-kans-gerindra-gabung-koalisi){:target="_blank" rel="noopener"}, pertemuan mereka memang membahas kemungkinan tersebut. “Tapi ini belum final. Kami sudah bicara banyak mengenai kemungkinan Partai Gerindra (masuk) koalisi kita,” ujar Jokowi, dikutip *[Liputan6](https://www.liputan6.com/news/read/4084350/melihat-kemesraan-jokowi-prabowo-dan-kans-gerindra-gabung-koalisi){:target="_blank" rel="noopener"}*.
 
@@ -62,6 +47,28 @@ Lalu skenario mana yang mungkin terjadi di Indonesia?
 Dua-duanya mungkin. Tidak harus yang satu terjadi, dan efek yang lain hilang. Dalam kasus Indonesia, mungkin saja skenario bagi-bagi kekuasaan ini punya efek samping sistem yang tidak lagi terpolarisasi. Minimal, sampai pemilu diadakan lagi 5 tahun mendatang.
 
 Namun di saat yang sama, elite-elite politik makin sukar dikontrol akuntabilitasnya. Sebagai misal, elite dapat saja mengeluarkan kebijakan yang seyogianya diperdebatkan di antara mereka (sebab mereka kan aslinya punya mandat dari pemilih dan ideologi yang berbeda-beda), namun ujung-ujungnya kebijakan itu tidak mereka perdebatkan secara sungguh-sungguh karena mereka udah satu kubu semua alias efek dinamika demokrasi yang kolusif tadi.
+
+</div>
+
+---
+
+<div class="english-note" lang="en" markdown="1">
+
+## Two Scenarios for a Government without Opposition {#note}
+
+*–cartel or consociation, probably both*
+
+In October 2019, ten days before Jokowi's second cabinet was named, Prabowo met the president on a Friday. Yudhoyono had met him the day before. Both meetings were about joining the government. I wrote [a piece for Mojok](https://mojok.co/esai/dua-skenario-bila-gerindra-dan-demokrat-beneran-gabung-koalisi-pemerintah/){:target="_blank" rel="noopener"} asking what happens to a democracy when the losers move in with the winners.
+
+Opposition would not vanish. PAN and PKS looked set to stay out. But it would be much weaker, and a weak opposition means a weak check on the executive. A parliament without real opponents drifts toward the rubber stamp. The New Order's MPR is the extreme case.
+
+Beyond that, I saw two scenarios. The first is a cartel. Dan Slater and Erica Simmons call the Indonesian version "promiscuous power-sharing": the president hands out cabinet seats to nearly everyone, including parties that lost. The cost is vertical accountability. Elections are supposed to let voters punish parties. If the losers govern anyway, your vote matters less, and democracy turns collusive.
+
+The second is consociation, Arend Lijphart's more hopeful reading of the same behaviour. In deeply divided societies, rival elites can sit at one table on purpose, set aside differences of ideology, ethnicity or religion, and make the system more stable.
+
+My answer was that both could happen at once. A big tent might lower the polarization of 2019, at least until the next election. But elites who all sit on the same side stop arguing in earnest, and decisions that deserved a fight would pass without one.
+
+*Added December 2026.* Gerindra joined that month: Prabowo became defense minister. Demokrat followed in February 2024, when Agus Harimurti Yudhoyono entered the cabinet, leaving PKS as the only party outside. The cartel scenario, it is fair to say, did not stay a scenario.
 
 </div>
 

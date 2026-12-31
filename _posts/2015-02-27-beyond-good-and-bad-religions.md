@@ -13,20 +13,6 @@ comments: false
 
 *–less theology, more political economy*
 
-In February 2015 President Joko Widodo closed the sixth Indonesian Muslims Congress in Yogyakarta with an odd speech. He began with the familiar compliment: foreign leaders, he said, kept praising Indonesia as a model of tolerant, "good" Islam. Then he changed the subject to poverty, redistribution and corruption. To the hall it may have sounded like a non sequitur. I thought he was onto something, and [wrote so in *The Jakarta Post*](https://www.thejakartapost.com/news/2015/02/27/tackling-intolerance-beyond-religion.html){:target="_blank" rel="noopener"}.
-
-The compliment does not survive the record. Setara Institute counted 724 cases of persecution of religious minorities from 2010 to 2012, about 241 a year. The CIRI human rights dataset scored Indonesia zero on freedom of religion in almost every year after 1999, the worst score available. The state was part of the problem.
-
-The usual reply is to list counterexamples of good Indonesian Islam, and there are plenty. But that keeps us inside the same binary: a religion is either good or bad, and the facts must be bent to fit. The binary fails everywhere. Burma's supposedly peaceful Buddhism did not protect the Rohingya.
-
-My argument was to look somewhere else. Vedi Hadiz traces the rise of radical Islamism to the decline of the secular Left. When grievances about inequality have no secular party to carry them, religion becomes the vehicle. Brandon Kendhammer found something similar in Nigeria's sharia laws after 1999: economic problems recast as moral ones. Seen this way, radicalism is less about theology than about development that left too many people behind, and about the opportunists who exploit that misery in the name of religion.
-
-So the president's detour was not a detour. If you want more tolerance, start with poverty and inequality, and stop asking whether the religion is good.
-
----
-
-The original, as it appeared in *The Jakarta Post*:
-
 <div class="reprint" markdown="1">
 
 **Tackling Intolerance beyond Good and Bad Religions**
@@ -76,3 +62,17 @@ The effort to improve religious tolerance in Indonesia can only be successfully 
 President Jokowi’s speech is just a long overdue reminder of this important point.
 
 </div>
+
+---
+
+## A note on this piece {#note}
+
+In February 2015 President Joko Widodo closed the sixth Indonesian Muslims Congress in Yogyakarta with an odd speech. He began with the familiar compliment: foreign leaders, he said, kept praising Indonesia as a model of tolerant, "good" Islam. Then he changed the subject to poverty, redistribution and corruption. To the hall it may have sounded like a non sequitur. I thought he was onto something, and [wrote so in *The Jakarta Post*](https://www.thejakartapost.com/news/2015/02/27/tackling-intolerance-beyond-religion.html){:target="_blank" rel="noopener"}.
+
+The compliment does not survive the record. Setara Institute counted 724 cases of persecution of religious minorities from 2010 to 2012, about 241 a year. The CIRI human rights dataset scored Indonesia zero on freedom of religion in almost every year after 1999, the worst score available. The state was part of the problem.
+
+The usual reply is to list counterexamples of good Indonesian Islam, and there are plenty. But that keeps us inside the same binary: a religion is either good or bad, and the facts must be bent to fit. The binary fails everywhere. Burma's supposedly peaceful Buddhism did not protect the Rohingya.
+
+My argument was to look somewhere else. Vedi Hadiz traces the rise of radical Islamism to the decline of the secular Left. When grievances about inequality have no secular party to carry them, religion becomes the vehicle. Brandon Kendhammer found something similar in Nigeria's sharia laws after 1999: economic problems recast as moral ones. Seen this way, radicalism is less about theology than about development that left too many people behind, and about the opportunists who exploit that misery in the name of religion.
+
+So the president's detour was not a detour. If you want more tolerance, start with poverty and inequality, and stop asking whether the religion is good.

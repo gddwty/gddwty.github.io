@@ -1,35 +1,22 @@
 ---
-title: "Arief Budiman, Steadfast Though the Sky Falls"
+title: "Yang Tetap Teguh Walau Langit Runtuh"
+lang: id
 date: 2020-04-25 12:00:00 +0000
 permalink: /blog/arief-budiman/
 topics: [history, essay]
-published_in: 'First published in *Geotimes*, April 2020, as “[Yang Tetap Teguh Walau Langit Runtuh](https://geotimes.id/kolom/tetap-teguh-walau-langit-runtuh/){:target="_blank" rel="noopener"}.”'
-excerpt: "–scholar and activist at once. A note on my 2020 Geotimes tribute to Arief Budiman, through his 1996 debate with Rizal Mallarangeng."
+published_in: 'Terbit pertama di *Geotimes*, April 2020. [Versi asli](https://geotimes.id/kolom/tetap-teguh-walau-langit-runtuh/){:target="_blank" rel="noopener"}.'
+excerpt: "–sarjana sekaligus aktivis. Terbit pertama di Geotimes, April 2020."
 read_time: true
 share: false
 related: false
 comments: false
 ---
 
-*–scholar and activist at once*
+*–sarjana sekaligus aktivis*
 
-When Arief Budiman died in April 2020, I remembered him in [*Geotimes*](https://geotimes.id/kolom/tetap-teguh-walau-langit-runtuh/){:target="_blank" rel="noopener"} through an old quarrel with his friend and former student, Rizal Mallarangeng.
-
-In 1996 Human Rights Watch gave Arief a Hellman/Hammett award, the prize for writers persecuted for their work. He had just been pushed out of his teaching post at Satya Wacana. Rizal, then a PhD student at Ohio State, welcomed the award in *Gatra*, and then poked his old friend. Socialism had gone bankrupt from Moscow to East Berlin; South Korea, and Indonesia too, had grown fast against the predictions of dependency theory. An activist, Rizal wrote, begins with certainty and ends with certainty. A scientist revises when the data say so. Which was Arief? A hero with a lost cause, Rizal concluded. This was the mid-1990s, and Fukuyama was in fashion.
-
-Arief replied in *Kompas* ten days later. In a thousand words he gave a small masterclass in the philosophy of science. Rizal, he said, treated social reality as fixed and objective, as a positivist would. But social reality is also made, by people and by power. Capitalism has a history; it only looks natural. To mistake a human creation for an unchangeable world is to serve, without knowing it, the powers that be.
-
-I read the exchange as an undergraduate in Bulaksumur, and I was on Rizal's side. His dissertation, published by Kompas, was the book that made me want to study political economy, and his prose was better. Later, I ended up studying under teachers who shared Arief's views and had been his comrades. On rereading, Arief's plain argument won me back. Graduate school will do that to you.
-
-Rizal was right about one thing: Arief was a Kantian who would fight for the truth though the sky fall. But Arief's truth was a historical materialist's, made by human effort rather than found. Gramsci, whom Arief often quoted, had the phrase for him: pessimism of the intellect, optimism of the will. The scholar doubted everything. The activist kept going anyway.
-
----
-
-The original, in Indonesian, as it appeared in *Geotimes*:
+<p class="note-pointer" lang="en">In Indonesian. <a href="#note">A note in English</a> follows the article.</p>
 
 <div class="reprint" lang="id" markdown="1">
-
-**Yang Tetap Teguh Walau Langit Runtuh**
 
 Saya ingin mengenang Arief Budiman, aktivis dan sarjana yang melegenda di kalangan mahasiswa itu, dengan menziarahi debatnya dengan kawan dan muridnya sendiri, Rizal Mallarangeng, di medio 1996.
 
@@ -74,5 +61,25 @@ Ada baiknya kita mungkin meminjam ungkapan Gramsci—seorang pemikir yang kerap 
 Selamat jalan Prof, selamat berkumpul lagi dengan rekan-rekan seperjuangan. You will be sorely missed.
 
 *Jogjakarta, 25 April 2020.*
+
+</div>
+
+---
+
+<div class="english-note" lang="en" markdown="1">
+
+## Arief Budiman, Steadfast Though the Sky Falls {#note}
+
+*–scholar and activist at once*
+
+When Arief Budiman died in April 2020, I remembered him in [*Geotimes*](https://geotimes.id/kolom/tetap-teguh-walau-langit-runtuh/){:target="_blank" rel="noopener"} through an old quarrel with his friend and former student, Rizal Mallarangeng.
+
+In 1996 Human Rights Watch gave Arief a Hellman/Hammett award, the prize for writers persecuted for their work. He had just been pushed out of his teaching post at Satya Wacana. Rizal, then a PhD student at Ohio State, welcomed the award in *Gatra*, and then poked his old friend. Socialism had gone bankrupt from Moscow to East Berlin; South Korea, and Indonesia too, had grown fast against the predictions of dependency theory. An activist, Rizal wrote, begins with certainty and ends with certainty. A scientist revises when the data say so. Which was Arief? A hero with a lost cause, Rizal concluded. This was the mid-1990s, and Fukuyama was in fashion.
+
+Arief replied in *Kompas* ten days later. In a thousand words he gave a small masterclass in the philosophy of science. Rizal, he said, treated social reality as fixed and objective, as a positivist would. But social reality is also made, by people and by power. Capitalism has a history; it only looks natural. To mistake a human creation for an unchangeable world is to serve, without knowing it, the powers that be.
+
+I read the exchange as an undergraduate in Bulaksumur, and I was on Rizal's side. His dissertation, published by Kompas, was the book that made me want to study political economy, and his prose was better. Later, I ended up studying under teachers who shared Arief's views and had been his comrades. On rereading, Arief's plain argument won me back. Graduate school will do that to you.
+
+Rizal was right about one thing: Arief was a Kantian who would fight for the truth though the sky fall. But Arief's truth was a historical materialist's, made by human effort rather than found. Gramsci, whom Arief often quoted, had the phrase for him: pessimism of the intellect, optimism of the will. The scholar doubted everything. The activist kept going anyway.
 
 </div>

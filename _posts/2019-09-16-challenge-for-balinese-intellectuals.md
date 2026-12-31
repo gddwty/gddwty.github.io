@@ -1,31 +1,22 @@
 ---
-title: "The Challenge for Young Balinese Intellectuals"
+title: "Menyoal Tantangan Intelektual Muda Bali ala Ngurah Suryawan"
+lang: id
 date: 2019-09-16 12:00:00 +0000
 permalink: /blog/challenge-for-balinese-intellectuals/
 topics: [Bali, essay]
-published_in: 'First published in *BaleBengong*, September 16, 2019, as “[Menyoal Tantangan Intelektual Muda Bali ala Ngurah Suryawan](https://balebengong.id/menyoal-tantangan-intelektual-bali/){:target="_blank" rel="noopener"}.”'
-excerpt: "–the comfort zone, not the coconut shell. A reply to Ngurah Suryawan: Balinese intellectuals are not held back by looking inward, and Bali is not the same thing as Hindu."
+published_in: 'Terbit pertama di *BaleBengong*, 16 September 2019. [Versi asli](https://balebengong.id/menyoal-tantangan-intelektual-bali/){:target="_blank" rel="noopener"}.'
+excerpt: "–zona nyaman, bukan tempurung. Terbit pertama di BaleBengong, 16 September 2019."
 read_time: true
 share: false
 related: false
 comments: false
 ---
 
-*–the comfort zone, not the coconut shell*
+*–zona nyaman, bukan tempurung*
 
-In September 2019 my old friend Ngurah Suryawan, an anthropologist I knew from the Etnohistori collective in Jogja, wrote in [*Tatkala*](http://www.tatkala.co/2019/09/14/saru-gremeng-intelektual-muda-hindu/){:target="_blank" rel="noopener"} that young Hindu Balinese intellectuals are barely heard in national and global debates. *Saru gremeng*, he called it: faint, indistinct. His diagnosis was that they live like a frog under a coconut shell, looking only at Bali, and mostly in order to defend Balinese culture. I replied in *BaleBengong*.
-
-I made two points. The first was about categories. Ngurah used "Balinese" and "Hindu" as if they were the same thing. They are not. There are Balinese Christians, Catholics and Muslims, and many Balinese who do not practise the modern, PHDI-style Hinduism we know today. Students of religion know that "Hindu" itself is a social construction. Because he merged the two, Ngurah missed Balinese who already have national standing, such as Made "Tony" Supriatma, trained at Cornell under Ben Anderson and a leading voice on the Indonesian military and on Papua. People like him have simply become Indonesians, and so do not register as Balinese thinkers at all.
-
-The second was about the cause. If some Balinese intellectuals are not heard nationally, it may not be because they look inward. Many have tried the national stage and simply not been good enough. The recipe is no secret: think independently instead of quoting others, write clearly, and keep learning after the doctorate. The real challenge, I argued, is not the coconut shell. It is the comfort zone: repeating the same themes, and not continuing to learn.
-
----
-
-The original, in Indonesian, as it appeared in *BaleBengong*:
+<p class="note-pointer" lang="en">In Indonesian. <a href="#note">A note in English</a> follows the article.</p>
 
 <div class="reprint" lang="id" markdown="1">
-
-**Menyoal Tantangan Intelektual Muda Bali ala Ngurah Suryawan**
 
 Saya sudah lama sekali tidak menulis opini ataupun esai ringan. Apalagi yang menanggapi tulisan dari Ngurah Suryawan: kawan lama di kolektif Etnohistori di Jogja. Alasannya sederhana, kualitas tulisan Ngurah jarang yang ada perlu ditanggapi.
 
@@ -64,5 +55,21 @@ Beberapa resep menjadi pemikir dan intelektual yang berhasil saya rasa kawan Ngu
 Saya rasa tantangan intelektual Bali terkini bukanlah perspektif *inward looking* dan kejumudan pada peran menjadi jago kebudayaan. Tantangan mereka kini adalah keluar dari zona nyaman repetisi tema pemikiran, dan tentu saja kemalasan untuk belajar dan mengembangkan diri.
 
 Tulisan ini ingin saya tutup dengan dengan ucapan penyemangat pada kawan Ngurah: mungkin sekali kawan Ngurah nanti jadi intelektual Bali berikutnya yang kiprahnya terdengar di pentas nasional dan tidak hanya membahas soal budaya Bali. Dengan catatan, tentu saja, kawan Ngurah tidak berhenti belajar.
+
+</div>
+
+---
+
+<div class="english-note" lang="en" markdown="1">
+
+## The Challenge for Young Balinese Intellectuals {#note}
+
+*–the comfort zone, not the coconut shell*
+
+In September 2019 my old friend Ngurah Suryawan, an anthropologist I knew from the Etnohistori collective in Jogja, wrote in [*Tatkala*](http://www.tatkala.co/2019/09/14/saru-gremeng-intelektual-muda-hindu/){:target="_blank" rel="noopener"} that young Hindu Balinese intellectuals are barely heard in national and global debates. *Saru gremeng*, he called it: faint, indistinct. His diagnosis was that they live like a frog under a coconut shell, looking only at Bali, and mostly in order to defend Balinese culture. I replied in *BaleBengong*.
+
+I made two points. The first was about categories. Ngurah used "Balinese" and "Hindu" as if they were the same thing. They are not. There are Balinese Christians, Catholics and Muslims, and many Balinese who do not practise the modern, PHDI-style Hinduism we know today. Students of religion know that "Hindu" itself is a social construction. Because he merged the two, Ngurah missed Balinese who already have national standing, such as Made "Tony" Supriatma, trained at Cornell under Ben Anderson and a leading voice on the Indonesian military and on Papua. People like him have simply become Indonesians, and so do not register as Balinese thinkers at all.
+
+The second was about the cause. If some Balinese intellectuals are not heard nationally, it may not be because they look inward. Many have tried the national stage and simply not been good enough. The recipe is no secret: think independently instead of quoting others, write clearly, and keep learning after the doctorate. The real challenge, I argued, is not the coconut shell. It is the comfort zone: repeating the same themes, and not continuing to learn.
 
 </div>
