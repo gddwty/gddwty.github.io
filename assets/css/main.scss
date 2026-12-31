@@ -13,7 +13,6 @@
 
     "themes",
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
-    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
 
     "include/mixins",
     "vendor/susy/susy",
@@ -184,21 +183,22 @@ h1, h2, h3, h4, h5, h6, .author__name, .page__title, .archive__item-title, .mast
 .archive__item-title { text-wrap: balance; }
 table { font-variant-numeric: tabular-nums; }
 
+/* Always light, whatever the visitor's phone or computer is set to */
+:root { color-scheme: only light; }
+
 /* Menu: all four sections always visible, no dropdown */
 #site-nav > button { display: none; }
 
-/* Phones: name and light/dark switch on the first line, the four sections on the second */
+/* Phones: name on the first line, the four sections on the second */
 @media (max-width: 767px) {
   .masthead { position: absolute; }                 /* scrolls away, leaving the screen for reading */
   .masthead__inner-wrap { padding: 0.35em 1em 0; }
   .greedy-nav { min-width: 0; background: transparent; }
   .greedy-nav .visible-links { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; width: 100%; }
   .greedy-nav .visible-links li { display: block; padding: 0; background: transparent; }
-  .greedy-nav .visible-links li.masthead__menu-item--lg { grid-column: 1 / 3; grid-row: 1; }
-  .greedy-nav .visible-links #theme-toggle { grid-column: 3 / 5; grid-row: 1; justify-self: end; }
+  .greedy-nav .visible-links li.masthead__menu-item--lg { grid-column: 1 / -1; grid-row: 1; }
   .greedy-nav .visible-links a { margin: 0; padding: 0.65rem 0; }
-  .greedy-nav .visible-links #theme-toggle a { width: 44px; padding: 0.85rem 0; justify-content: flex-end; }
-  .greedy-nav .visible-links li:not(.masthead__menu-item--lg):not(#theme-toggle) a { font-size: 15px; }
+  .greedy-nav .visible-links li:not(.masthead__menu-item--lg) a { font-size: 15px; }
   .greedy-nav .visible-links .masthead__menu-item--lg.selected a { border-bottom-color: transparent; }
 }
 
