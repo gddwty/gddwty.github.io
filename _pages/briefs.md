@@ -1,9 +1,10 @@
 ---
-permalink: /analysis/
-title: "Analysis"
+permalink: /briefs/
+title: "Briefs"
 hide_title: true
 author_profile: false
 redirect_from:
+  - /analysis/
   - /blog/
   - /notes/
   - /blog/sorted-or-mixed/

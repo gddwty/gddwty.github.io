@@ -212,5 +212,12 @@ table { font-variant-numeric: tabular-nums; }
   .sidebar .author__urls-wrapper { display: none; }  /* empty: LinkedIn is in the bio text */
 }
 
-/* Home: the analysis list sits close under the commentary list */
+/* Home: the briefs list sits close under the commentary list */
 .recent-posts + .recent-posts { margin-top: 1.6em; }
+
+/* Briefs: key points box at the top */
+.key-points { margin: 1.2em 0 1.8em; padding: 1em 1.2em; border-radius: 6px; background: color-mix(in srgb, var(--global-link-color) 9%, transparent); font-size: 0.92em; }
+.key-points p, .key-points ul { margin: 0 0 0.6em; }
+.key-points ul { padding-left: 1.2em; }
+.key-points li { margin-bottom: 0.35em; }
+.key-points > :last-child { margin-bottom: 0; }

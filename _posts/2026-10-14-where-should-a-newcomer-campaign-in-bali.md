@@ -16,6 +16,18 @@ comments: false
 
 <p class="post-tags"><span class="tag">#data</span> <span class="tag">#elections</span> <span class="tag">#Bali</span></p>
 
+<div class="key-points" markdown="1">
+
+**Key points**
+
+- Four of Bali's nine DPR seats went to parties other than PDI-P in 2024. Each seat cost about 143,000 votes.
+- Buleleng, Karangasem and Denpasar held more than half of the votes won by PDI-P's rivals in 2019, the latest public result below the province.
+- The closest contest is inside the party. Golkar, Gerindra, Demokrat and NasDem won one seat each, so only the top vote-getter on each list went to Jakarta.
+
+**What it means.** Choose a party that can win a seat. Campaign in the north and east if it already has roots there, and in Denpasar if it does not. Plan for at least 50,000 personal votes.
+
+</div>
+
 Suppose you want to sit in the DPR for Bali, and you are not from PDI-P. Where do you spend your campaign money? The lazy answer is "join PDI-P". Fair enough, but let us assume our candidate is stubborn, and look at the numbers.
 
 First, the scale of the problem. Bali is one electoral district with nine seats. In 2024 PDI-P took 52.5 percent of the vote and five of the seats. The other four went to Golkar, Gerindra, Demokrat and NasDem, one each. A seat cost about 143,000 votes. So there is room outside PDI-P, but only about four chairs of it.

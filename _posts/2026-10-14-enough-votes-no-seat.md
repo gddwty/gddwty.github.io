@@ -13,6 +13,18 @@ comments: false
 
 <p class="post-tags"><span class="tag">#data</span> <span class="tag">#elections</span> <span class="tag">#Jakarta</span></p>
 
+<div class="key-points" markdown="1">
+
+**Key points**
+
+- Ten small parties won 413,353 votes in Jakarta II in 2024, about one in six, and no seats. None reached the 4 percent national threshold.
+- PSI's 183,836 votes would have been enough for the district's last seat, had the party passed the threshold.
+- Newcomers do win, but on a big party's list. Three of the seven winners were first-timers.
+
+**What it means.** For a newcomer, the choice of party comes before the campaign. Personal popularity counts only once the party has passed 4 percent nationally and won a seat in the district, which took about 161,000 votes in 2024.
+
+</div>
+
 I have been wondering how hard it really is for a newcomer from a small party to get into the DPR. Not in some remote district where nobody knows the candidates, but in the capital, where a fresh face with a following should have the best shot. So I took the official 2024 results and looked at Jakarta II.
 
 Jakarta II is a slightly odd district. It covers Central and South Jakarta and, for reasons that make sense mainly to election administrators, every Indonesian who votes abroad. It elects seven members, and in 2024 it counted 2.54 million valid votes. The map below shows the capital's three districts. Jakarta II, in gold, is also the most expensive: a party needed 161,019 votes to win its last seat there, against about 130,000 in the other two.

@@ -14,7 +14,7 @@
             {% else %}
               {% assign domain = base_path %}
             {% endif %}
-            <li class="masthead__menu-item persist {% if page.published_in %}{% if link.url == '/commentary/' %}selected{% endif %}{% elsif page.collection == 'posts' %}{% if link.url == '/analysis/' %}selected{% endif %}{% elsif page.url contains link.url and link.url != '/' %}selected{% endif %}">
+            <li class="masthead__menu-item persist {% if page.published_in %}{% if link.url == '/commentary/' %}selected{% endif %}{% elsif page.collection == 'posts' %}{% if link.url == '/briefs/' %}selected{% endif %}{% elsif page.url contains link.url and link.url != '/' %}selected{% endif %}">
               <a href="{{ domain }}{{ link.url }}">{{ link.title }}</a>
             </li>
           {% endfor %}

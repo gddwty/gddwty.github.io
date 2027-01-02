@@ -16,7 +16,7 @@ redirect_from:
 ---
 
 {% comment %} The list builds itself: any post with a published_in line in its header appears here, in full text. {% endcomment %}
-{% assign pieces = site.posts | where_exp: "p", "p.published_in" %}
+{% include commentary-order.html %}
 <div class="commentary-list">
 {% for post in pieces %}
 {% assign outlet = post.published_in | split: "*" %}{% assign dek = post.excerpt | strip_html | split: ". " | first | strip %}

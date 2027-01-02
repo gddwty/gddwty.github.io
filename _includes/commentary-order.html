@@ -1,0 +1,3 @@
+{% comment %} Builds "pieces": commentary, newest first. A post with list_after: /address/ in its header is placed right below that post instead. {% endcomment %}
+{% assign published = site.posts | where_exp: "p", "p.published_in" %}{% assign pieces = "" | split: "" %}
+{% for p in published %}{% unless p.list_after %}{% assign pieces = pieces | push: p %}{% for q in published %}{% if q.list_after == p.url %}{% assign pieces = pieces | push: q %}{% endif %}{% endfor %}{% endunless %}{% endfor %}

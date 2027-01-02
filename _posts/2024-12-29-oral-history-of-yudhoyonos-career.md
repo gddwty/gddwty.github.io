@@ -2,6 +2,7 @@
 title: "Oral History of Yudhoyono's Career"
 permalink: /blog/oral-history-of-yudhoyonos-career/
 topics: [presidents, bookreview]
+list_after: /blog/psis-electoral-gambit/  # shown below this post in Commentary, out of date order
 published_in: 'First published in *The Indonesian Quarterly* 52, no. 2 (2024): 167–170. [PDF](https://raw.githubusercontent.com/gddwty/papers/main/reviews/IQ%20Q2%20Book%20Review%20-%20Pak%20Gde.pdf){:target="_blank" rel="noopener"}.'
 excerpt: "A review of Standing Firm for Indonesia's Democracy, an oral history of Susilo Bambang Yudhoyono's career, from military officer to two-term president."
 read_time: true
