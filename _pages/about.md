@@ -24,3 +24,10 @@ If you'd like to connect, I'm on <a class="inline-pill" href="https://www.linked
 <p class="recent-posts__item"><a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if outlet.size > 1 %} <span class="recent-posts__date"><em>{{ outlet[1] }}</em>, {{ post.date | date: "%Y" }}</span>{% endif %}</p>
 {% endfor %}
 </div>
+
+<div class="recent-posts">
+<p class="recent-posts__label"><a class="tag" href="{{ '/analysis/' | relative_url }}">#analysis</a></p>
+{% assign home_analysis = site.posts | where_exp: "p", "p.published_in == nil" %}{% for post in home_analysis limit:3 %}
+<p class="recent-posts__item"><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="recent-posts__date">{{ post.date | date: "%B %Y" }}</span></p>
+{% endfor %}
+</div>

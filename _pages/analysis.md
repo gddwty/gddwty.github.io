@@ -1,12 +1,19 @@
 ---
-permalink: /blog/
-title: "Blog"
+permalink: /analysis/
+title: "Analysis"
 hide_title: true
 author_profile: false
 redirect_from:
+  - /blog/
   - /notes/
   - /blog/sorted-or-mixed/
   - /blog/old-cleavages-new-maps/
+  - /blog/elder-brother-of-the-king/
+  - /blog/singaraja-1939-map-key/
+  - /blog/wijk-kampoeng-bandjar/
+  - /blog/what-the-new-order-took-away/
+  - /blog/still-clear-says-the-minister/
+  - /blog/not-so-common-apparently/
 ---
 
 {% assign blog_posts = site.posts | where_exp: "p", "p.published_in == nil" %}{% assign all_topics = "" | split: "" %}{% for post in blog_posts %}{% for t in post.topics %}{% assign all_topics = all_topics | push: t %}{% endfor %}{% endfor %}{% assign topics = all_topics | uniq %}

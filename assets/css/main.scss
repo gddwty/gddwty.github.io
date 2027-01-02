@@ -211,3 +211,6 @@ table { font-variant-numeric: tabular-nums; }
   .sidebar .author__content { display: block; flex: 1; width: auto; padding: 0; }
   .sidebar .author__urls-wrapper { display: none; }  /* empty: LinkedIn is in the bio text */
 }
+
+/* Home: the analysis list sits close under the commentary list */
+.recent-posts + .recent-posts { margin-top: 1.6em; }
